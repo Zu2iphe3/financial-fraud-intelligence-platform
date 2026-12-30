@@ -72,7 +72,7 @@ declared dependencies:
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt -c constraints.txt
 ```
 
 Copy the example configuration if `.env` does not already exist:

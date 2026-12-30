@@ -49,7 +49,7 @@ explicit for future feature, API, and model work.
 ## Local setup
 
 1. Copy `.env.example` to `.env` and replace the PostgreSQL password placeholder.
-2. Install Python dependencies with `python -m pip install -r requirements.txt`.
+2. Install Python dependencies with `python -m pip install -r requirements.txt -c constraints.txt`.
 3. Start PostgreSQL and Kafka:
 
    ```powershell

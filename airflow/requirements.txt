@@ -1,3 +1,4 @@
 # Runtime packages used by the existing ingestion and validation modules.
-psycopg[binary]==3.3.4
+# Versions must match the root constraints.txt (checked by tests/test_dependency_pins.py).
+psycopg[binary]==3.3.11
 pytest==8.4.2

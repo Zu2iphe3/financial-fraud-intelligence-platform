@@ -40,9 +40,13 @@ cd financial-fraud-intelligence-platform
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt -c constraints.txt
 python -c "import streamlit; print(f'Streamlit {streamlit.__version__} is installed')"
 ```
+
+The `-c constraints.txt` option installs the exact versions this project was tested with
+(see [Dependency management](DEPENDENCY_MANAGEMENT.md)). The first install downloads several
+gigabytes, including PyTorch for the policy assistant, and can take 10-15 minutes.
 
 The import check must succeed in the same activated environment that will launch the
 dashboard. A previously created environment elsewhere on the machine is not required.
@@ -56,7 +60,7 @@ $projectEnvironment = Join-Path $env:LOCALAPPDATA "ffip-venv"
 py -3.12 -m venv $projectEnvironment
 & "$projectEnvironment\Scripts\Activate.ps1"
 python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt -c constraints.txt
 python -c "import streamlit; print(f'Streamlit {streamlit.__version__} is installed')"
 ```
 
