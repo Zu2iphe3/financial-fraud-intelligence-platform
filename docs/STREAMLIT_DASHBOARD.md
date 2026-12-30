@@ -64,7 +64,7 @@ DASHBOARD_HEALTH_CACHE_SECONDS=20
 Install declared dependencies in the project virtual environment:
 
 ```powershell
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt -c constraints.txt
 python -c "import streamlit; print(f'Streamlit {streamlit.__version__} is installed')"
 ```
 

@@ -139,7 +139,7 @@ git clone https://github.com/Zu2iphe3/financial-fraud-intelligence-platform.git
 cd financial-fraud-intelligence-platform
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt -c constraints.txt
 Copy-Item .env.example .env
 ```
 
@@ -199,6 +199,7 @@ held-out test evidence, verified RAG sources, and the privacy-cropped selected M
 | Serving and application | [FastAPI scoring](docs/PREDICTION_API.md), [Streamlit dashboard](docs/STREAMLIT_DASHBOARD.md) |
 | RAG | [Knowledge base](docs/FRAUD_POLICY_KNOWLEDGE_BASE.md), [local RAG assistant](docs/RAG_ASSISTANT.md) |
 | Attribution | [Dataset and model attribution](docs/DATASET_AND_MODEL_ATTRIBUTION.md) |
+| Engineering | [Dependency management](docs/DEPENDENCY_MANAGEMENT.md) |
 
 ## Automated platform validation
 

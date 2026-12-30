@@ -6,8 +6,11 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /opt/app
 
+# constraints.txt locks transitive packages (for example starlette and pydantic) to the
+# versions the test suite ran against, so a rebuild cannot silently change them.
 COPY api/requirements.txt /tmp/api-requirements.txt
-RUN pip install --no-cache-dir -r /tmp/api-requirements.txt \
+COPY constraints.txt /tmp/constraints.txt
+RUN pip install --no-cache-dir -r /tmp/api-requirements.txt -c /tmp/constraints.txt \
     && useradd --create-home --uid 10001 apiuser
 
 # The model is not copied into image history. Compose mounts the versioned approved

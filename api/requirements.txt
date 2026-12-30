@@ -1,7 +1,11 @@
-fastapi>=0.115,<1.0
+# Runtime packages for the scoring API image.
+# The model-format packages must match the approved bundle's model_manifest.json.
+# Every version here must also appear, unchanged, in the root constraints.txt; the
+# Dockerfile installs with that file so transitive packages are locked as well.
+fastapi==0.170.7
 joblib==1.4.2
 numpy==2.2.6
 pandas==2.2.2
 scikit-learn==1.5.1
-uvicorn>=0.32,<1.0
+uvicorn==0.58.0
 xgboost==2.1.4

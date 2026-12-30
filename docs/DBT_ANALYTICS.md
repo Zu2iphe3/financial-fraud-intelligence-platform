@@ -81,7 +81,7 @@ learning feature pipeline.
 Install the repository dependencies and start PostgreSQL:
 
 ```powershell
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt -c constraints.txt
 docker compose up --detach --wait postgres
 ```
 
@@ -93,7 +93,7 @@ and create the virtual environment at a shorter local path:
 $dbtEnvironment = Join-Path $env:LOCALAPPDATA "ffip-dbt-venv"
 python -m venv $dbtEnvironment
 & "$dbtEnvironment\Scripts\Activate.ps1"
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt -c constraints.txt
 ```
 
 This environment stays outside Git and contains dependencies only—not project data or
